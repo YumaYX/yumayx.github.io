@@ -32,6 +32,13 @@ a:hover {
     text-decoration: underline;
 }
 
+pre {
+    background: #ffe100 !important;
+    color: #000 !important;
+    border: 0;
+    border-radius: 1rem;
+}
+
 pre code {
     border-radius: 1rem;
     line-height: 1.8rem;
@@ -40,8 +47,9 @@ pre code {
 }
 
 pre code,
-code {
-    background: #ffe100;
+pre code span {
+    background: transparent !important;
+    color: #000 !important;
     border: 0;
 }
 
