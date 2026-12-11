@@ -39,6 +39,11 @@ pre {
     border-radius: 1rem;
 }
 
+code {
+    background-color: #ffe100;
+    border: 0;
+}
+
 pre code {
     display: block;
     border-radius: 1rem;
