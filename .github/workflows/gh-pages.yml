@@ -36,7 +36,7 @@ jobs:
       - name: Build with jekyll
         # Outputs to the './_site' directory by default
         run: |
-          ruby app.rb
+          #ruby app.rb
           rm -f sample.markdown
           bundle exec jekyll build
           #sed -z "s/\s\s//g; s/\n//g; s/> </></g" _site/index.html -i
